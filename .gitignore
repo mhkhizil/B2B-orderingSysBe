@@ -26,6 +26,9 @@ lerna-debug.log*
 *.launch
 .settings/
 *.sublime-workspace
+.cursor/
+.history/
+
 
 # IDE - VSCode
 .vscode/*
